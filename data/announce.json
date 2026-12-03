@@ -3,12 +3,34 @@
  "province_name": "江苏",
  "operator": "mobile",
  "source_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250.html",
- "updated": "2026-12-02 12:21",
- "checked_at": "2026-12-02 12:21",
+ "updated": "2026-12-03 17:48",
+ "checked_at": "2026-12-03 17:48",
  "status": "ok",
  "error": "",
  "count": 15,
  "items": [
+  {
+   "id": "56340",
+   "title": "10086客户服务热线服务时间及服务范围的公告",
+   "date": "2026-12-02",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56340.html",
+   "summary": "尊敬的客户： 10086客户服务热线是全国统一的中国移动通信客户服务热线，客户可以通过拨打10086进入24小时自助语音服务系统进行业务查询、办理等各项服务。在指定时间段内，客户可根据需要拨打10086进入热线人工台进行业务咨询与办理，具体",
+   "content": "尊敬的客户：<br><p>　　10086客户服务热线是全国统一的中国移动通信客户服务热线，客户可以通过拨打10086进入24小时自助语音服务系统进行业务查询、办理等各项服务。在指定时间段内，客户可根据需要拨打10086进入热线人工台进行业务咨询与办理，具体人工服务时间与内容如下：</p><p><table><tbody><tr><td colspan=\"2\"><p><strong>服务时间</strong></p></td><td><p><strong>服务范围</strong></p></td></tr><tr><td><p>8: 00-22: 00</p></td><td><p>人工服务时段</p></td><td><p>可进行业务受理、各类业务咨询及投诉与建议。</p></td></tr><tr><td><p>22:00-次日8:00</p></td><td><p>夜间紧急服务时段</p></td><td><p>仅提供停复机、国际及港澳台漫游服务、呼叫转移、备卡激活、PUK码查询、故障处理等紧急服务。</p></td></tr><tr><td colspan=\"3\"><p>注：全球通钻卡、白金卡、金卡客户，提供24小时全人工服务。</p></td></tr></tbody></table></p><div></div><p><br></p><p><a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261130/20261130092702374SQB.xlsx\" target=\"_blank\" rel=\"noopener noreferrer\"></a></p><p><a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261124/20261124112634121nd4.xlsx\" target=\"_blank\" rel=\"noopener noreferrer\"></a></p><p><a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261119/20261119165343035dOK.xlsx\" target=\"_blank\" rel=\"noopener noreferrer\"></a></p><p>中国移动通信集团江苏有限公司</p><div>2026年12月2日</div>",
+   "attachments": [
+    {
+     "name": "20261130092702374SQB.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261130/20261130092702374SQB.xlsx"
+    },
+    {
+     "name": "20261124112634121nd4.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261124/20261124112634121nd4.xlsx"
+    },
+    {
+     "name": "20261119165343035dOK.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261119/20261119165343035dOK.xlsx"
+    }
+   ]
+  },
   {
    "id": "56322",
    "title": "关于2G网络升级及WAP类套餐调整的公告",
@@ -205,15 +227,6 @@
      "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261119/20261119165343035dOK.xlsx"
     }
    ]
-  },
-  {
-   "id": "56204",
-   "title": "2026年11月23日系统升级公告",
-   "date": "2026-11-19",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56204.html",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年11月23日22:00至次日10:00进行业务支撑系统升级，调整期间，全省营业系统、10086系统业务办理存在中断，网上营业厅、掌上营业厅、短信营业厅、自助终端等所有渠道查询受理业",
-   "content": "尊敬的客户：<br><p>　　为给客户提供更优质的服务，我公司将于2026年11月23日22:00至次日10:00进行业务支撑系统升级，调整期间，全省营业系统、10086系统业务办理存在中断，网上营业厅、掌上营业厅、短信营业厅、自助终端等所有渠道查询受理业务出现短时中断，充值复机、短信提醒、国漫开通及扣费时间有所延迟，全省话单查询、电子发票等受影响。<br>　　给您带来不便，敬请广大客户谅解！</p><p>中国移动通信集团江苏有限公司</p><div>2026年11月19日</div>",
-   "attachments": []
   }
  ]
 }

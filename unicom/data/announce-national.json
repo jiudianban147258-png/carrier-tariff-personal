@@ -3,8 +3,8 @@
  "province_name": "全国总部",
  "operator": "unicom",
  "source_url": "https://www.10010.com/wt_links/index.html#/announcementPage",
- "updated": "2026-12-02 12:21",
- "checked_at": "2026-12-02 12:21",
+ "updated": "2026-12-03 17:48",
+ "checked_at": "2026-12-03 17:48",
  "status": "ok",
  "error": "",
  "count": 15,
@@ -127,21 +127,21 @@
    "attachments": []
   },
   {
-   "id": "04aefaf08b9f8e4b018baa2a633d01c7",
-   "title": "沃支付收银台优惠活动",
-   "date": "2023-11-07",
-   "page_url": "https://www.10010.com/wt_links/index.html#/announcementDetail?announcementId=04aefaf08b9f8e4b018baa2a633d01c7&pageSize=12&pageNo=1",
-   "summary": "",
-   "content": "<p><img src=\"https://m1.img.10010.com/resources/noticeSys/20231107/png//20231107222259339.png\"></p>",
-   "attachments": []
-  },
-  {
    "id": "04aefaf08b9f8e4b018baa253b8700cf",
    "title": "关于沃视频“超燃观影节 刷片赢大礼”活动的通告",
    "date": "2023-11-07",
    "page_url": "https://www.10010.com/wt_links/index.html#/announcementDetail?announcementId=04aefaf08b9f8e4b018baa253b8700cf&pageSize=12&pageNo=1",
    "summary": "",
    "content": "<p><img src=\"https://m1.img.10010.com/resources/noticeSys/20231107/png//20231107221714792.png\"></p>",
+   "attachments": []
+  },
+  {
+   "id": "04aefaf08b9f8e4b018baa3ccf0002fd",
+   "title": "中国联通APP“钜惠三重家庭礼 共享千万补贴”活动",
+   "date": "2023-11-07",
+   "page_url": "https://www.10010.com/wt_links/index.html#/announcementDetail?announcementId=04aefaf08b9f8e4b018baa3ccf0002fd&pageSize=12&pageNo=1",
+   "summary": "",
+   "content": "<p><img src=\"https://m1.img.10010.com/resources/noticeSys/20231107/png//20231107224258612.png\"></p>",
    "attachments": []
   }
  ]
