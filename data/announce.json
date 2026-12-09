@@ -3,12 +3,26 @@
  "province_name": "江苏",
  "operator": "mobile",
  "source_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250.html",
- "updated": "2026-12-09 05:52",
- "checked_at": "2026-12-09 20:08",
- "status": "failed",
- "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+ "updated": "2026-12-10 01:46",
+ "checked_at": "2026-12-10 01:46",
+ "status": "ok",
+ "error": "",
  "count": 15,
  "items": [
+  {
+   "id": "56398",
+   "title": "流量月包（2022版）-10元1GB等29款业务停售公告",
+   "date": "2026-12-08",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56398.html",
+   "summary": "尊敬的客户： 为进一步简化资费结构，为您提供更优质的服务，我公司将从2026年12月20日起，停止销售 流量月包（2022版）-10元1GB等29款业务。详情请咨询10086。 感谢您的理解和支持！ 特此公告。 停售叠加包业务.xlsx 中",
+   "content": "尊敬的客户：<br><p>　　为进一步简化资费结构，为您提供更优质的服务，我公司将从2026年12月20日起，停止销售 流量月包（2022版）-10元1GB等29款业务。详情请咨询10086。<br>　　感谢您的理解和支持！<br>　　特此公告。</p><p>　　<a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261208/20261208172851651nHg.xlsx\" target=\"_blank\" rel=\"noopener noreferrer\">停售叠加包业务.xlsx</a></p><p>中国移动通信集团江苏有限公司</p><div>2026年12月8日</div>",
+   "attachments": [
+    {
+     "name": "停售叠加包业务.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261208/20261208172851651nHg.xlsx"
+    }
+   ]
+  },
   {
    "id": "56360",
    "title": "2026年12月15日系统升级公告",
@@ -198,15 +212,6 @@
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56319.html",
    "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月3日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、上网、互联网电视业务的正常使用。 给您带来不便，敬请广大客户谅解！ 中国移动通信集团江苏有限公司",
    "content": "尊敬的客户：<br><p>　　为给客户提供更优质的服务，我公司将于2026年12月3日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、上网、互联网电视业务的正常使用。<br>　　给您带来不便，敬请广大客户谅解！</p><p>中国移动通信集团江苏有限公司</p><div>2026年11月27日</div>",
-   "attachments": []
-  },
-  {
-   "id": "56318",
-   "title": "2026年12月2日系统升级公告",
-   "date": "2026-11-27",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56318.html",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月2日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、手机上网、互联网电视、物联网上网业务的正常使用。 给您带来不便，敬请广大客户谅解！ 中国移动通信",
-   "content": "尊敬的客户：<br><p>　　为给客户提供更优质的服务，我公司将于2026年12月2日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、手机上网、互联网电视、物联网上网业务的正常使用。<br>　　给您带来不便，敬请广大客户谅解！</p><p>中国移动通信集团江苏有限公司</p><div>2026年11月27日</div>",
    "attachments": []
   }
  ]
