@@ -4,9 +4,9 @@
  "operator": "mobile",
  "source_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250.html",
  "updated": "2026-12-09 05:52",
- "checked_at": "2026-12-09 05:52",
- "status": "ok",
- "error": "",
+ "checked_at": "2026-12-09 20:08",
+ "status": "failed",
+ "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
  "count": 15,
  "items": [
   {
