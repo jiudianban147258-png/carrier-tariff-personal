@@ -4,9 +4,9 @@
  "operator": "unicom",
  "source_url": "https://www.10010.com/wt_links/index.html#/announcementPage",
  "updated": "2026-12-26 03:46",
- "checked_at": "2026-12-26 03:46",
- "status": "ok",
- "error": "",
+ "checked_at": "2026-12-26 18:57",
+ "status": "failed",
+ "error": "The read operation timed out",
  "count": 15,
  "items": [
   {

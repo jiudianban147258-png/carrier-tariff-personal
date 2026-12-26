@@ -4,9 +4,9 @@
  "operator": "mobile",
  "source_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250.html",
  "updated": "2026-12-26 03:45",
- "checked_at": "2026-12-26 03:45",
- "status": "ok",
- "error": "",
+ "checked_at": "2026-12-26 18:57",
+ "status": "failed",
+ "error": "<urlopen error [Errno 101] Network is unreachable>",
  "count": 15,
  "items": [
   {
