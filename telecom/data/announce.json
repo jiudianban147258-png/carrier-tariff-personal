@@ -4,9 +4,9 @@
  "operator": "telecom",
  "source_url": "https://img.189.cn/js/notice_list/",
  "updated": "2026-12-29 22:52",
- "checked_at": "2026-12-29 22:52",
- "status": "ok",
- "error": "",
+ "checked_at": "2026-12-29 23:20",
+ "status": "failed",
+ "error": "<urlopen error [Errno 101] Network is unreachable>",
  "count": 15,
  "items": [
   {
