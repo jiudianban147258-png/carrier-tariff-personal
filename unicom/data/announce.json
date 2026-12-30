@@ -3,10 +3,10 @@
  "province_name": "江苏",
  "operator": "unicom",
  "source_url": "https://www.10010.com/wt_links/index.html#/announcementPage",
- "updated": "2026-12-30 17:02",
- "checked_at": "2026-12-30 19:58",
- "status": "failed",
- "error": "The read operation timed out",
+ "updated": "2026-12-31 00:54",
+ "checked_at": "2026-12-31 00:54",
+ "status": "ok",
+ "error": "",
  "count": 15,
  "items": [
   {
