@@ -4,9 +4,9 @@
  "operator": "unicom",
  "source_url": "https://www.10010.com/wt_links/index.html#/announcementPage",
  "updated": "2026-12-31 19:45",
- "checked_at": "2026-12-31 19:45",
- "status": "ok",
- "error": "",
+ "checked_at": "2026-12-31 20:18",
+ "status": "failed",
+ "error": "HTTP Error 554: Response Timeout by EdgeOne",
  "count": 15,
  "items": [
   {
