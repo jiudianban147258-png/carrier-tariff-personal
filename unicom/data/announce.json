@@ -3,10 +3,10 @@
  "province_name": "江苏",
  "operator": "unicom",
  "source_url": "https://www.10010.com/wt_links/index.html#/announcementPage",
- "updated": "2027-01-01 20:18",
- "checked_at": "2027-01-02 00:27",
- "status": "failed",
- "error": "HTTP Error 554: Response Timeout by EdgeOne",
+ "updated": "2027-01-02 06:07",
+ "checked_at": "2027-01-02 06:07",
+ "status": "ok",
+ "error": "",
  "count": 15,
  "items": [
   {
